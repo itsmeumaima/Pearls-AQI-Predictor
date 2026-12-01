@@ -1,4 +1,4 @@
 forecast_date,horizon,predicted_AQI,category
-2026-12-01,AQI_t+1,104.44,Unhealthy for Sensitive Groups
-2026-12-02,AQI_t+2,98.09,Moderate
-2026-12-03,AQI_t+3,108.5,Unhealthy for Sensitive Groups
+2026-12-02,AQI_t+1,108.08,Unhealthy for Sensitive Groups
+2026-12-03,AQI_t+2,111.27,Unhealthy for Sensitive Groups
+2026-12-04,AQI_t+3,114.9,Unhealthy for Sensitive Groups
