@@ -1,4 +1,4 @@
 forecast_date,horizon,predicted_AQI,category
-2026-12-16,AQI_t+1,94.51,Moderate
-2026-12-17,AQI_t+2,98.56,Moderate
-2026-12-18,AQI_t+3,95.96,Moderate
+2026-12-17,AQI_t+1,81.13,Moderate
+2026-12-18,AQI_t+2,89.29,Moderate
+2026-12-19,AQI_t+3,92.67,Moderate
