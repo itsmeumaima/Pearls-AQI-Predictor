@@ -1,4 +1,4 @@
 forecast_date,horizon,predicted_AQI,category
-2027-01-02,AQI_t+1,82.19,Moderate
-2027-01-03,AQI_t+2,89.77,Moderate
-2027-01-04,AQI_t+3,97.48,Moderate
+2027-01-03,AQI_t+1,88.06,Moderate
+2027-01-04,AQI_t+2,97.73,Moderate
+2027-01-05,AQI_t+3,103.68,Unhealthy for Sensitive Groups
